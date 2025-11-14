@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>LeakGuard</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color:rgb(255, 255, 255); 
+        color: #000000; 
+        margin: 0;
+        padding: 0;
+        min-width: 300px;
+      }
+
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 10px 20px;
+        gap: 15px;
+        border-bottom: 2px solid #000000;
+      }
+
+      h1 {
+        color: #000000;
+        margin: 0;
+        font-size: 22px;
+      }
+
+      h2 {
+        color: #000000;
+        padding: 10px 20px;
+        margin: 10px 0 0 0;
+        font-size: 18px;
+      }
+
+      .settings {
+        padding: 10px 20px;
+        border: 2px solid rgb(0, 0, 0);
+        border-radius: 8px;
+        margin: 10px 20px;
+      }
+
+      label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 5px 0;
+      }
+
+      label input {
+        margin-right: 5px;
+      }
+
+      button {
+        background-color: #000000;
+        color: #ffffff;
+        border: none;
+        border-radius: 5px;
+        padding: 6px 12px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+
+      button:hover {
+        background-color:rgb(19, 66, 187);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvDvYZmsLv-OZAce-eOK_6h5yPP4ZmIC7SlQ&s" alt="LeakGuard logo" width="40" height="40" />
+      <h1>LeakGuard</h1>
+    </div>
+
+    <div class="settings">
+      <label><input type="checkbox" id="enabledCheckbox" /> Enable</label>
+    </div>
+
+    <h2>Redact Settings</h2>
+    <div class="settings">
+      <label><input type="checkbox" id="creditCard" /> Credit Card Numbers</label>
+      <label><input type="checkbox" id="jwt" /> JSON Web Tokens</label>
+      <label><input type="checkbox" id="apiKey" /> API Keys</label>
+      <label><input type="checkbox" id="phoneNumber" /> Phone Numbers</label>
+      <label><input type="checkbox" id="names" /> Person Names</label>
+      <label><input type="checkbox" id="locations" /> Locations</label>
+      <button id="selectAll">Select All</button>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

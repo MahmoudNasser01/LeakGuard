@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "LeakGuard",
+  "description": "This extension redacts sensitive data in the user input for ChatGPT allowing a form of Data Leak Protection.",
+  "version": "1.0",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://chat.openai.com/*"],
+  "icons": {
+  "16": "icons/favicon-1.png",
+  "48": "icons/favicon-1.png",
+  "128": "icons/favicon-1.png"
+},
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Data Leak Protection"
+  },
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["dist/bundle.js"],
+      "matches": ["https://chat.openai.com/*"],
+      "use_dynamic_url": false
+    }
+  ]
+}
